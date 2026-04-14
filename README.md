@@ -31,7 +31,7 @@ Right now I'm focused on a deceptively simple idea: **quantifying the physical w
 
 ---
 
-## Current projects
+## Projects Hightlight
 
 | Project | What it is |
 |---|---|
