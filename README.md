@@ -1,47 +1,27 @@
 # Chi Feng Chang
-*@Vipipi · Los Angeles · prev. Yahoo ML*
 
----
+**Machine learning engineer working on robotics and spatial memory**  
+Los Angeles · Previously at Yahoo · [Calabi](https://github.com/calabi-inc) · [LinkedIn](https://linkedin.com/in/chi-feng-chang)
 
-There is so much still undone.
-Space unexplored. Diseases uncured. Oceans full of our mistakes.
-Land we poisoned that we haven't healed. Lives — human and animal — cut shorter than they should be.
-I've been laid off twice. I'm still here. Still trying to help.
+I want a robot to be able to answer **“Where did I last see the red mug?”** even after it leaves the room.
 
----
+At Calabi, I work on [RTSM](https://github.com/calabi-inc/rtsm), an open-source spatial memory system for robots. It combines color, depth, and camera pose to build a searchable 3D map. I [tuned the depth filter](https://github.com/calabi-inc/rtsm/commit/f2c5b9c73296ad4ff58b2805a9e7f8e2d7ce30b3) after finding that it was discarding plants when the camera could see the wall through their leaves.
 
-I'm an introvert and a dreamer who spent years building ML systems at Yahoo before the world reminded me that survival and purpose don't always move in sync. I believe technology — when built with integrity and empathy — is one of the few levers we actually have. So I keep building.
+[<img src="https://raw.githubusercontent.com/calabi-inc/rtsm/main/repo_media/rtsm-demo-gif.gif" alt="RTSM demo showing how camera observations become a 3D object map" width="540">](https://youtu.be/abhXsbvOLQg)
 
-Right now I'm focused on a deceptively simple idea: **quantifying the physical world so computers can reason about it.** I've been asking that question since my final year at university, when I built a spatial scanner from scratch using a stepper motor and a time-of-flight sensor. The tools have changed. The question hasn't.
+[Watch the full demo](https://youtu.be/abhXsbvOLQg) · [Explore the code](https://github.com/calabi-inc/rtsm)
 
----
+## Testing spatial memory on an RC car
 
-## Things I want to exist in the world
+Does remembering where objects are help a robot navigate? I used an [RC car](https://github.com/Vipipi/rtsm-rc-car-agent) to compare runs with and without spatial memory. A phone streams camera data to RTSM, a Python agent plans the route, and an ESP32 controls the motors.
 
-- Space exploration within reach of more people
-- Nuclear-contaminated land restored to life
-- Ocean plastic pulled back out
-- Diseases we call incurable, cured
-- Longer lives — for humans, dogs, and cats
-- Global warming slowed by engineering, not just protest
-- Microplastics removed from bodies and ecosystems
-- Entropy, where possible, reversed
+Two other projects make it easier to get sensor data into RTSM.
 
-*I haven't solved any of these yet. But I think the foundation is spatial intelligence, embodied automation, and tools that help researchers move faster. That's what I'm building toward.*
+- [Calabi Lens](https://github.com/calabi-inc/rtsm-arkit-client) streams video, camera pose, and optional LiDAR depth from an iPhone using ARKit.
+- [RTAB-Map bridge](https://github.com/calabi-inc/rtabmap-zmq-bridge) streams RealSense color and depth frames from Windows to RTAB-Map in Docker or WSL over ZeroMQ.
 
----
+## How I got here
 
-## Projects Hightlight
+In my final year at university, I built a [3D scanner](https://github.com/Vipipi/environmental_scanner) with a stepper motor and a time-of-flight sensor. Back then, I wanted to measure the shape of a room. After years building ML systems at Yahoo, I came back to a question that still keeps me busy. *What should a machine remember about a room once it leaves?*
 
-| Project | What it is |
-|---|---|
-| **[rtsm](https://github.com/calabi-inc/rtsm)** | Real-Time Spatio-Semantic Memory. SigLIP embeddings + spatial indexing + MCP interface. A machine that knows where things are and what they mean. |
-| **[rtabmap-zmq-bridge](https://github.com/calabi-inc/rtabmap-zmq-bridge)** | Bridging RTAB-Map SLAM to modern messaging. Spatial data streams made composable. |
-| **[rtsm-arkit-client](https://github.com/calabi-inc/rtsm-arkit-client)** | ARKit iOS client feeding live spatial data. H.264 / NV12 / JPEG encoding. |
-| **[environmental-scanner](https://github.com/Vipipi/environmental_scanner)** | My university final project — built from first principles. A stepper motor, a time-of-flight sensor, and the question that's driven everything since: *can we teach machines to understand the space around them?* |
-
----
-
-I value integrity and empathy above all else in how we build and who we build for.
-
-[@calabi-inc](https://github.com/calabi-inc) · [LinkedIn](https://linkedin.com/in/chi-feng-chang) · Dreams → Code → Reality
+I’m still a dreamer. I’d love to see robots help clean up contaminated land and pull plastic out of the ocean. For now, I’m working on getting one to remember where it saw the mug.
